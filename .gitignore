@@ -45,3 +45,7 @@ Thumbs.db
 
 
 .tools/
+
+# Installed coding-agent skills (restore with `npx skills install` using skills-lock.json)
+
+.agents/

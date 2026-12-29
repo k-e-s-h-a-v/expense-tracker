@@ -92,5 +92,10 @@ dependencies {
     // ViewModel utilities for Compose
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0")
 
+    // Gemini API: HTTPS calls to the Interactions API using a user-provided API key
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    // Encrypt the user-provided Gemini API key with Android Keystore
+    implementation("androidx.security:security-crypto:1.1.0-alpha07")
+
     testImplementation("junit:junit:4.13.2")
 }
